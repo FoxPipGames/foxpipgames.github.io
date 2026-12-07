@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-03T09:00:00+09:00",
+  "updatedAt": "2026-12-08T00:00:00+09:00",
   "notices": [
     {
-      "id": "test-001",
+      "id": "welcome-2026-12",
       "type": "info",
       "priority": 1,
-      "startAt": "2026-11-03T00:00:00+09:00",
-      "endAt": "2026-12-31T23:59:59+09:00",
+      "startAt": "2026-12-08T00:00:00+09:00",
+      "endAt": "2027-01-31T23:59:59+09:00",
       "minAppVersion": null,
       "maxAppVersion": null,
       "dismiss": "once",
       "title": {
-        "ko": "테스트 공지",
-        "en": "Test notice"
+        "ko": "밀어서 셋에 오신 것을 환영합니다!",
+        "en": "Welcome to Triple Slide!"
       },
       "body": {
-        "ko": "이 공지는 공지 팝업 동작을 확인하기 위한 테스트입니다.",
-        "en": "This is a test notice to verify the notice popup."
+        "ko": "밀어서 셋을 찾아 주셔서 감사합니다.\n\n보드를 상하좌우로 밀어 같은 색 구슬 3개를 맞춰 없애 보세요. 밀 때마다 바깥에서 새 구슬이 들어오니 보드가 가득 차지 않게 조심하세요!\n\n· 한 번에 많이 없앨수록 보너스 점수\n· 가끔 나오는 폭탄 구슬과 무지개 구슬을 활용해 보세요\n· 업적 74개에 도전해 보세요\n\n불편한 점이나 의견은 설정의 '문의하기'로 보내 주세요. 즐거운 시간 되세요!",
+        "en": "Thank you for playing Triple Slide.\n\nSlide the board up, down, left or right to match 3 balls of the same color. Every slide brings a new ball in from the edge, so don't let the board fill up!\n\n· Clear more at once for bonus points\n· Make the most of the rare bomb and rainbow balls\n· Take on all 74 achievements\n\nHave feedback or a problem? Send it with CONTACT US in Settings. Have fun!"
       },
       "link": null
     }

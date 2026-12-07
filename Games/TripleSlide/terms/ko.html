@@ -120,14 +120,10 @@
       cursor: pointer; padding: 10px 16px; border: 1px solid #d4d4d8; border-bottom: 0;
       border-radius: 8px 8px 0 0; background: #f3f4f6; color: #444; line-height: 1.4;
     }
-    .version-tabs label small { display: block; font-size: 13px; color: #666; }
     .version-panel { display: none; }
     #ver-1:checked ~ .version-tabs label[for="ver-1"] { background: #222; color: #fff; border-color: #222; }
-    #ver-1:checked ~ .version-tabs label[for="ver-1"] small { color: #ddd; }
     #ver-1:focus-visible ~ .version-tabs label[for="ver-1"] { outline: 2px solid #2563eb; outline-offset: 2px; }
     #ver-1:checked ~ #panel-1 { display: block; }
-    .change-box { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 20px 0; }
-    .change-box ul { margin: 8px 0; }
     .version-intro { color: #444; }
     @media (max-width: 520px) {
       .version-tabs { flex-wrap: nowrap; gap: 6px; }
@@ -142,26 +138,15 @@
 
     <h1>이용약관</h1>
 
-    <p class="version-intro">지금 적용되는 이용약관은 <strong>버전 1.0.0</strong>(첫 출시 판, 2026년 11월 7일 시행)입니다. 문서 버전은 그 내용이 처음 적용되는 앱 버전과 같으며, 개정되면 이 페이지에 새 버전 탭이 추가됩니다.</p>
+    <p class="version-intro">지금 적용되는 이용약관은 <strong>2026년 12월 9일</strong>부터 시행됩니다. 개정되면 이전 약관도 이 페이지에서 볼 수 있습니다.</p>
 
     <div class="versions">
-      <input type="radio" name="version" id="ver-1" data-version="1.0.0" data-effective="2026-11-07T00:00:00+09:00" checked />
-      <div class="version-tabs" role="group" aria-label="문서 버전">
-        <label for="ver-1"><span data-current="버전 1.0.0 (현행)" data-upcoming="버전 1.0.0 (현행)">버전 1.0.0 (현행)</span><small>2026년 11월 7일 시행</small></label>
+      <input type="radio" name="version" id="ver-1" data-version="2026-12-09" data-effective="2026-12-09T00:00:00+09:00" checked />
+      <div class="version-tabs" role="group" aria-label="시행일">
+        <label for="ver-1"><span data-current="2026년 12월 9일 시행 (현행)" data-upcoming="2026년 12월 9일 시행 (현행)">2026년 12월 9일 시행 (현행)</span></label>
       </div>
 
-      <section class="version-panel" id="panel-1" aria-label="버전 1.0.0">
-      <div class="change-box">
-        <p><strong>이 판의 안내</strong> (게시·시행 2026년 11월 7일 · 첫 출시 판)</p>
-        <ul>
-          <li>앱 출시 전에 게시했던 약관(2026년 11월 4일 수정)에 아래 내용을 더해 첫 출시 판으로 정리했습니다. 앱이 출시되기 전이므로 이전 게시본이 적용된 이용자는 없습니다.</li>
-          <li><strong>제9조 2항</strong>: 서비스를 시작할 때 최신 버전인지 확인하기 위해 인터넷 연결이 필요하며, 연결되지 않으면 연결될 때까지 이용할 수 없다는 내용을 추가했습니다. 인터넷 연결이 필요한 기능에 공지 확인도 추가했습니다.</li>
-          <li><strong>제9조 3항 신설</strong>: 더 새로운 버전이 있으면 업데이트한 뒤에 이용할 수 있다는 내용을 추가했습니다.</li>
-          <li><strong>제24조</strong>: 시행일을 2026년 11월 7일로 정했습니다.</li>
-        </ul>
-        <p>이 약관은 앱을 처음 실행할 때 표시되는 동의 화면에서 동의한 때부터 적용됩니다. 문의: foxpip4855@gmail.com</p>
-      </div>
-
+      <section class="version-panel" id="panel-1" aria-label="2026년 12월 9일 시행">
 
       <div class="notice-box">
         본 약관 중 <span class="key">서비스 중단, 계약 해지, 회사의 면책사항</span>
@@ -196,7 +181,7 @@
       <h2>제4조 (이용 계약과 이용 연령)</h2>
 
       <ol>
-        <li>이용 계약은 이용자가 서비스를 내려받아 이 약관에 동의하고 이용을 시작한 때 성립합니다. 서비스는 <strong>최초 실행 시 이 약관과 개인정보처리방침을 확인하고 동의하는 화면</strong>을 제공하며, 동의하지 않으면 서비스를 시작할 수 없습니다. 약관과 방침은 설정 화면에서 언제든 다시 볼 수 있습니다. 서비스는 <strong>회원가입 없이</strong> 이용할 수 있습니다.</li>
+        <li>이용 계약은 이용자가 서비스를 내려받아 이 약관에 동의하고 이용을 시작한 때 성립합니다. 서비스는 <strong>최초 실행 시 이 약관에 동의하고 개인정보처리방침을 확인하는 화면</strong>을 제공하며, 약관에 동의하지 않으면 서비스를 시작할 수 없습니다. 약관과 방침은 설정 화면에서 언제든 다시 볼 수 있습니다. 서비스는 <strong>회원가입 없이</strong> 이용할 수 있습니다.</li>
         <li>서비스는 <strong>만 13세 이상</strong>을 대상으로 합니다. 만 13세 미만의 아동은 서비스를 이용할 수 없습니다.</li>
       </ol>
 
@@ -274,7 +259,7 @@
 
       <ol>
         <li>서비스에는 Google AdMob이 제공하는 광고가 표시됩니다. 광고는 게임 오버 화면을 나갈 때 전면 광고로 표시될 수 있습니다.</li>
-        <li><strong>보상형 광고</strong>가 제공되는 경우, 이용자가 선택해 끝까지 시청한 경우에만 보상이 지급됩니다. 중간에 닫거나 광고를 불러오지 못한 경우에는 보상이 지급되지 않을 수 있습니다.</li>
+        <li>판 중에는 이용자가 직접 골라 시청하는 <strong>보상형 광고</strong>가 제공됩니다("구슬 바꾸기", "되돌리기"). 보상형 광고는 선택 사항이며, 보지 않아도 게임은 그대로 이어집니다. 보상은 이용자가 선택해 끝까지 시청한 경우에만 지급됩니다. 중간에 닫거나 광고를 불러오지 못한 경우에는 보상이 지급되지 않을 수 있습니다.</li>
         <li>광고의 내용은 광고주와 광고 서비스 제공자가 정하며, 광고주가 제공하는 상품·서비스에 관한 책임은 해당 광고주에게 있습니다.</li>
         <li>일부 지역에서는 광고 동의 절차가 제공되며, 맞춤형 광고에 동의하지 않으면 개인 맞춤이 아닌(제한된) 광고가 표시됩니다.</li>
       </ol>
@@ -286,19 +271,17 @@
         <li>이용자는 회사의 사전 동의 없이 서비스를 복제·배포·전송·2차적 저작물 작성 등에 이용할 수 없습니다.</li>
       </ol>
 
-      <h2>제15조 (이용 제한 및 이의 신청)</h2>
+      <h2>제15조 (이용 제한)</h2>
 
-      <ol>
-        <li>이용자가 제8조를 위반한 경우 회사는 사전 안내 후 해당 이용자의 서비스 이용을 제한할 수 있습니다. 긴급한 보안 문제가 있으면 먼저 조치하고 사후에 안내할 수 있습니다.</li>
-        <li>이용 제한에 이의가 있는 이용자는 제23조의 이메일로 이의를 신청할 수 있으며, 회사는 접수일로부터 <strong>7일 이내</strong>에 검토 결과를 회신합니다.</li>
-      </ol>
+      <p>
+        회사는 계정이나 서버를 운영하지 않으므로 개별 이용자의 서비스 이용을 제한하지 않습니다. 다만 이용자가 제8조를 위반해 회사나 제3자에게 손해를 입힌 경우 회사는 관련 법령에 따른 조치를 할 수 있습니다.
+      </p>
 
       <h2>제16조 (계약 해지)</h2>
 
       <ol>
         <li><span class="key">이용자는 언제든 앱을 삭제하여 이용 계약을 해지할 수 있습니다.</span></li>
         <li><span class="key">앱을 삭제하면 기기에 저장된 <strong>게임 데이터가 함께 삭제되어 복구할 수 없습니다.</strong></span></li>
-        <li><span class="key">회사는 이용자가 이 약관을 중대하게 위반한 경우 이용을 제한하거나 계약을 해지할 수 있습니다.</span></li>
       </ol>
 
       <h2>제5장 손해배상 및 면책</h2>
@@ -322,7 +305,7 @@
         <li><span class="key">회사는 천재지변, 전쟁, 통신 장애, 기기·운영체제·앱 마켓의 문제 등 회사가 통제할 수 없는 사유로 서비스를 제공하지 못한 경우 책임을 지지 않습니다.</span></li>
         <li><span class="key">회사는 이용자의 귀책사유(기기 문제, 약관 위반 등)로 인한 손해, 게임 데이터의 손실에 대하여 책임을 지지 않습니다. 다만 회사의 고의 또는 중대한 과실로 인한 경우는 제외합니다.</span></li>
         <li><span class="key">회사는 광고에 포함된 제3자의 콘텐츠와 링크에 대해 책임을 지지 않습니다.</span></li>
-        <li><span class="key">서비스는 현재 상태 그대로(as is) 제공되며, 회사는 서비스에 오류가 없음을 보증하지 않습니다. 다만 회사는 발견된 오류를 합리적인 범위에서 수정하도록 노력합니다.</span></li>
+        <li><span class="key">서비스는 현재 상태 그대로(as is) 제공되며, 회사는 서비스에 오류가 없음을 보증하지 않습니다. 다만 회사는 발견된 오류를 합리적인 범위에서 수정하도록 노력하며, 회사의 고의 또는 중대한 과실로 인한 손해는 이 항에 따라 면책되지 않습니다.</span></li>
       </ol>
 
       <h2>제20조 (이용자에 대한 통지)</h2>
@@ -341,7 +324,7 @@
 
       <ol>
         <li>이용자는 제23조의 이메일로 서비스에 관한 고충과 의견을 접수할 수 있으며, 회사는 이를 신속하게 처리합니다.</li>
-        <li>회사와 이용자 사이에 분쟁이 있는 경우 한국소비자원(1372) 등 관련 기관의 조정을 이용할 수 있습니다.</li>
+        <li>회사와 이용자 사이에 분쟁이 있는 경우 콘텐츠분쟁조정위원회(www.kcdrc.kr, 1588-6234), 한국소비자원(1372) 등 관련 기관의 조정을 이용할 수 있습니다.</li>
       </ol>
 
       <h2>제23조 (사업자 정보 및 문의)</h2>
@@ -357,9 +340,8 @@
       <h2>제24조 (시행일)</h2>
 
       <ul>
-        <li>이 약관은 2026년 11월 7일부터 시행하며, 앱의 동의 화면에서 이 약관에 동의한 때부터 적용됩니다.</li>
-        <li>최종 수정일: 2026년 11월 7일</li>
-        <li>이 약관은 서비스의 첫 출시 판(버전 1.0.0)입니다. 출시 전에 게시했던 내용은 이 판에 합쳤으며, 적용된 이용자가 없어 따로 두지 않습니다.</li>
+        <li>이 약관은 2026년 12월 9일부터 시행하며, 앱의 동의 화면에서 이 약관에 동의한 때부터 적용됩니다.</li>
+        <li>최종 수정일: 2026년 12월 9일</li>
       </ul>
 
       </section>
@@ -372,7 +354,7 @@
   </main>
   <script>
     // Version tabs by date: the newest version whose effective time has passed is shown first and labelled
-    // "current"; a later one is "upcoming", an earlier one "previous". #v1 (or #1.0.0) opens that version
+    // "current"; a later one is "upcoming", an earlier one "previous". #v1 (or #2026-12-09) opens that version
     // instead. Without JavaScript the version checked in the markup is shown.
     (function () {
       "use strict";

@@ -120,14 +120,10 @@
       cursor: pointer; padding: 10px 16px; border: 1px solid #d4d4d8; border-bottom: 0;
       border-radius: 8px 8px 0 0; background: #f3f4f6; color: #444; line-height: 1.4;
     }
-    .version-tabs label small { display: block; font-size: 13px; color: #666; }
     .version-panel { display: none; }
     #ver-1:checked ~ .version-tabs label[for="ver-1"] { background: #222; color: #fff; border-color: #222; }
-    #ver-1:checked ~ .version-tabs label[for="ver-1"] small { color: #ddd; }
     #ver-1:focus-visible ~ .version-tabs label[for="ver-1"] { outline: 2px solid #2563eb; outline-offset: 2px; }
     #ver-1:checked ~ #panel-1 { display: block; }
-    .change-box { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 20px 0; }
-    .change-box ul { margin: 8px 0; }
     .version-intro { color: #444; }
     @media (max-width: 520px) {
       .version-tabs { flex-wrap: nowrap; gap: 6px; }
@@ -142,28 +138,15 @@
 
     <h1>Privacy Policy</h1>
 
-    <p class="version-intro"><strong>Version 1.0.0</strong> (the first release version, effective November 7, 2026) applies now. The document version matches the app version it first applies to; when this policy is revised, a new version tab is added to this page.</p>
+    <p class="version-intro">This policy is <strong>effective December 9, 2026</strong>. When it is revised, earlier versions remain available on this page.</p>
 
     <div class="versions">
-      <input type="radio" name="version" id="ver-1" data-version="1.0.0" data-effective="2026-11-07T00:00:00+09:00" checked />
-      <div class="version-tabs" role="group" aria-label="Document version">
-        <label for="ver-1"><span data-current="Version 1.0.0 (current)" data-upcoming="Version 1.0.0 (current)">Version 1.0.0 (current)</span><small>Effective November 7, 2026</small></label>
+      <input type="radio" name="version" id="ver-1" data-version="2026-12-09" data-effective="2026-12-09T00:00:00+09:00" checked />
+      <div class="version-tabs" role="group" aria-label="Effective dates">
+        <label for="ver-1"><span data-current="Effective December 9, 2026 (current)" data-upcoming="Effective December 9, 2026 (current)">Effective December 9, 2026 (current)</span></label>
       </div>
 
-      <section class="version-panel" id="panel-1" aria-label="Version 1.0.0">
-      <div class="change-box">
-        <p><strong>About this version</strong> (posted and effective November 7, 2026 · first release version)</p>
-        <ul>
-          <li>The policy posted before the app's release (last updated November 4, 2026) has been revised as below into the first release version. The app had not been released, so no player was ever under the earlier text.</li>
-          <li><strong>Sections 1, new 2.8, 3 and 4</strong>: the app checks Google Play for a newer version when it starts, with what Google may process then (the former 2.8 is now 2.9).</li>
-          <li><strong>Sections 1, 2.7 and 4</strong>: the notice file is also downloaded when you open Notices in Settings, and its purpose includes update messages.</li>
-          <li><strong>2.1</strong>: usage statistics and crash reports now list what is actually processed (no gameplay records are sent).</li>
-          <li><strong>2.2</strong>: when ads appear is corrected, and the description of rewarded ads, which this game does not have, is removed.</li>
-          <li><strong>2.5</strong>: information kept only on your device now includes the game in progress, your agreement to the Terms and the day you chose "Don't show again today" for notices; how result sharing works is added.</li>
-        </ul>
-        <p>Contact: foxpip4855@gmail.com</p>
-      </div>
-
+      <section class="version-panel" id="panel-1" aria-label="Effective December 9, 2026">
       <p>
         FoxPip ("we", "us") provides the mobile game "Triple Slide!" (the "Service"). We take your privacy seriously. This policy explains what information the Service processes, why, and the choices you have.
       </p>
@@ -174,9 +157,9 @@
         <li>There is <strong>no account or sign-up.</strong> We never ask you to type your name, email, phone number or address.</li>
         <li>On first launch you see <strong>a screen to review the Terms of Service and this Privacy Policy</strong>; you can read them again at any time in Settings.</li>
         <li>The Service has <strong>no in-app purchases.</strong> We do not process payment information.</li>
-        <li>Your game progress (best score, achievements, settings) is stored <strong>only on your device</strong> and is not sent to our servers.</li>
+        <li>Your game progress (best score, achievements, settings) is stored <strong>only on your device</strong> and is not sent to our servers. If you agree to usage statistics, a <strong>summary</strong> of each game, such as its score and number of turns, and whether you used rewarded ads are sent as usage statistics (section 2.1).</li>
         <li><strong>Usage statistics and crash reports are collected only if you agree.</strong> The game asks on first launch, the default is "off", and you can change your choice at any time in Settings.</li>
-        <li>The Service is free and shows <strong>ads (Google AdMob)</strong>, which may use an advertising identifier.</li>
+        <li>The Service is free and shows <strong>ads (Google AdMob)</strong>: an interstitial ad after a game, and a rewarded ad that you can choose to watch during a game. Ads may use an advertising identifier.</li>
         <li>Device information needed to show ads and to run the game engine (Unity) is processed whether or not you agree to the above (sections 2.2 to 2.4).</li>
         <li>To show notices, the app downloads a notice file from <strong>GitHub Pages</strong> when it starts and when you open Notices in Settings, and your IP address and similar data are sent to GitHub. This also happens whether or not you agree to the above (section 2.7).</li>
         <li>When the app starts, it <strong>asks Google Play whether a newer version is available</strong>; if there is one, you can keep playing after updating (section 2.8).</li>
@@ -194,20 +177,21 @@
       <table>
         <thead><tr><th>Category</th><th>Information</th><th>Purpose</th></tr></thead>
         <tbody>
-          <tr><td>Usage statistics (Firebase Analytics)</td><td>An app-instance identifier (a random value created per installation), device model, operating system and app version, language and approximate region (from IP address), and the app-use events Firebase records automatically (first open, session start, time in the app, ad impressions and similar). Gameplay records such as a run's score or moves are not sent.</td><td>Understand how the game is used and improve it</td></tr>
+          <tr><td>Usage statistics (Firebase Analytics)</td><td>An app-instance identifier (a random value created per installation), the advertising ID (Android advertising ID), device model, operating system and app version, language and approximate region (from IP address), how the app was installed (Google Play install referrer), the app-use events Firebase records automatically (first open, session start, time in the app, ad impressions and similar), and the game-use events the Service sends: <strong>a game's start and end</strong> (how it started, how it ended, score, number of turns, balls cleared, bomb balls set off, rainbow balls cleared, undos and ball changes used, time played, whether it was a new best), saving and exiting, and <strong>the steps of rewarded-ad use</strong> (the "Change a Ball" button shown, the pop-up opened, choosing to watch, whether the reward was earned, the ball picked). Individual swipes and board layouts are not sent.</td><td>Understand how the game is used and improve it, such as its difficulty and where ads appear</td></tr>
           <tr><td>Crash reports (Firebase Crashlytics)</td><td>An installation identifier, device model, operating system and app version, the call stack at the time of an error, the screen (scene name) at that moment, and significant errors the app recovered from (such as a save file that could not be read)</td><td>Find and fix crashes and errors</td></tr>
         </tbody>
       </table>
       </div>
       <ul>
         <li>If you do not agree, none of this is sent. The game works exactly the same.</li>
+        <li>The consent screen shows the purpose, the information, the transfer abroad (sent while you play to Google LLC servers in the United States and elsewhere), how long it is kept (usage statistics up to 14 months, crash reports 90 days), that declining has no downside, and asks players under 14 to decline. Section 4 has the transfer details.</li>
         <li>This information is <strong>not linked to</strong> your name, contact details or any account.</li>
       </ul>
 
       <h3>2.2 Ads (Google AdMob)</h3>
 
       <p>
-        To keep the game free, the Service shows Google AdMob ads. Google may process your <strong>advertising ID, device information, IP address and ad views/interactions</strong> to deliver ads and measure their performance. An interstitial ad may appear when you leave the results screen after a game (to play again or to go to the main menu). The Service has no rewarded ads.
+        To keep the game free, the Service shows Google AdMob ads. Google may process your <strong>advertising ID, device information, IP address and ad views/interactions</strong> to deliver ads and measure their performance. Ads appear in two ways: (1) an <strong>interstitial ad</strong> may appear when you leave the results screen after a game (to play again or to go to the main menu); (2) a <strong>rewarded ad</strong> plays only if you press the <strong>"Change a Ball"</strong> button that appears at certain points during a game, or the <strong>"Undo"</strong> button that takes back your last move, and choose to watch it. The rewarded ad is optional, and the game continues the same if you do not watch it. The same information as above is processed for the rewarded ad.
       </p>
       <ul>
         <li>In the European Economic Area, the UK and other regions that require it, the game first shows a short notice about ads, and then <strong>Google's User Messaging Platform (UMP)</strong> shows an ad-consent form. If you do not consent to personalised ads, ads are still shown, but they are <strong>non-personalised (limited) ads</strong>. Players in those regions can reopen the choice from <strong>"Privacy Options"</strong> in Settings.</li>
@@ -223,7 +207,7 @@
       <table>
         <thead><tr><th>Item</th><th>Details</th></tr></thead>
         <tbody>
-          <tr><td>Information</td><td>Advertising ID, ad views and clicks in the app, and interest topics provided by the device (such as Topics in the Android Privacy Sandbox)</td></tr>
+          <tr><td>Information</td><td>Advertising ID, ad views and clicks in the app, interest topics provided by the device (Topics in the Android Privacy Sandbox), and ad-measurement information (Attribution Reporting in the Android Privacy Sandbox)</td></tr>
           <tr><td>How it is collected</td><td>Automatically, by the Google Mobile Ads SDK in the app, when an ad is requested</td></tr>
           <tr><td>Purpose</td><td>Interest-based ads, measuring ad performance, preventing invalid clicks</td></tr>
           <tr><td>Processed by / retention</td><td>Google LLC / per Google's policies</td></tr>
@@ -232,7 +216,7 @@
       </table>
       </div>
       <p>
-        The Service is intended for people aged 13 and over and does not knowingly show personalised ads to children under 13.
+        The Service is intended for people aged 13 and over. We do not collect your age, and we do not knowingly use the activity information of a child under 14 for personalised ads (section 8).
       </p>
 
       <h3>2.4 Information processed by the game engine (Unity)</h3>
@@ -244,7 +228,7 @@
       <h3>2.5 Information kept only on your device</h3>
 
       <p>
-        Best score, the game in progress, achievements, sound/vibration/language and similar settings, your data-collection choice, your agreement to the Terms (the version and when) and the day you chose "Don't show again today" for notices are saved on your device. This is <strong>not sent to us.</strong> The app's data is excluded from Android cloud backup and device-to-device transfer, so it is removed when you uninstall the app and is not restored if you install it again.
+        Best score, the game in progress (including the event-ball ad state: when the next "Change a Ball" button appears, and a ball you have earned by watching an ad but not yet picked; and the undo state: how many undos you have used this game, when you can use the next one, and the board before your last move; and this game's time played and the bomb balls set off, rainbow balls cleared and ball changes so far), the interstitial-ad timing record (when the last interstitial ad was shown and how many games you have finished since), achievements, sound/vibration/language and similar settings, your data-collection choice, your agreement to the Terms (the version and when) and the day you chose "Don't show again today" for notices are saved on your device. This is <strong>not sent to us</strong> (if you agree to usage statistics, only the game summary in section 2.1 is sent as usage statistics). The app's data is excluded from Android cloud backup and device-to-device transfer, so it is removed when you uninstall the app and is not restored if you install it again.
       </p>
       <p>
         When you press <strong>Share</strong> on the results screen, the app makes a picture of your score in its temporary storage on your device and hands it to your device's share feature; it goes only to the app you choose. The picture and the share text are <strong>not sent to us</strong>, and the app you share to handles them under its own policy.
@@ -274,6 +258,14 @@
         The Service does not access your camera, microphone, contacts, precise location or photos, and does not process credit-card or bank details.
       </p>
 
+      <h3>2.10 Automatic collection, and what does not apply</h3>
+
+      <ul>
+        <li><strong>Automatic collection:</strong> the Service uses no web cookies. The SDKs in the app (Google Mobile Ads, Firebase and the Unity engine) collect the identifiers and device information in sections 2.1 to 2.4 automatically; how to refuse each is in section 2.1 ("Send Usage Data" in Settings), sections 2.2 and 2.3 (your device's ad settings, and "Privacy Options" in the EEA, the UK and similar regions) and section 4 (uninstalling the app).</li>
+        <li><strong>Pseudonymised data:</strong> the Service does not process pseudonymised data.</li>
+        <li><strong>Automated decisions:</strong> the Service makes no automated decisions that significantly affect you.</li>
+      </ul>
+
       <h2>3. How long we keep information</h2>
 
       <ul>
@@ -289,16 +281,23 @@
       <h2>4. Sharing, service providers and international transfers</h2>
 
       <p>
-        We do not sell your information, and we do not share it with third parties except where the law requires. We use the following providers, and your information may be processed and stored on Google, Unity and GitHub servers outside your country (mainly in the United States):
+        We do not sell your information. We use the following providers, and your information may be processed and stored on Google, Unity and GitHub servers outside your country (mainly in the United States). They work in two ways:
+      </p>
+      <ul>
+        <li><strong>Service providers acting for us:</strong> <strong>Google LLC</strong> (Firebase Analytics and Crashlytics: usage analysis, crash collection and storage) and <strong>GitHub, Inc.</strong> (GitHub Pages: hosting the notice file).</li>
+        <li><strong>Providers processing on their own account:</strong> through the SDKs and platforms in the Service, these providers process information directly, under their own responsibility and policies; we do not receive or store it. <strong>Google LLC</strong> (AdMob: showing ads, measuring them and preventing invalid clicks, sections 2.2 and 2.3; Google Play: the update check, section 2.8) and <strong>Unity Technologies</strong> (engine statistics, section 2.4).</li>
+      </ul>
+      <p>
+        Apart from these and where the law requires, we do not share your information with third parties. The transfer details are below; usage statistics and crash reports (section 2.1) are transferred abroad only with the consent you give on the first-launch screen.
       </p>
       <div class="table-wrap">
       <table>
-        <thead><tr><th>Recipient</th><th>Information</th><th>Purpose</th><th>How and when</th><th>Retention</th></tr></thead>
+        <thead><tr><th>Recipient</th><th>Country</th><th>Contact</th><th>Information</th><th>Purpose</th><th>How and when</th><th>Retention</th></tr></thead>
         <tbody>
-          <tr><td>Google LLC (Firebase Analytics, Crashlytics)</td><td>Section 2.1</td><td>Usage analysis, crash collection</td><td>Sent over the network after you agree, while you play</td><td>Section 3</td></tr>
-          <tr><td>Google LLC (AdMob, Google Play services)</td><td>Sections 2.2, 2.3 and 2.8</td><td>Showing ads, measuring performance, checking for app updates</td><td>Sent over the network when ads are requested and when the app starts</td><td>Per Google's policies</td></tr>
-          <tr><td>Unity Technologies (game engine)</td><td>Section 2.4</td><td>Statistics to improve the engine's device support</td><td>Sent over the network when the app starts</td><td>Per Unity's policies</td></tr>
-          <tr><td>GitHub, Inc. (GitHub Pages)</td><td>Section 2.7 (IP address, etc.)</td><td>Serving the notice file</td><td>Sent over the network when the app starts and when Notices is opened in Settings</td><td>Per GitHub's policies</td></tr>
+          <tr><td>Google LLC (Firebase Analytics, Crashlytics)</td><td>United States and other countries where Google has data centers</td><td>googlekrsupport@google.com</td><td>Section 2.1</td><td>Usage analysis, crash collection</td><td>Sent over the network after you agree, while you play</td><td>Section 3</td></tr>
+          <tr><td>Google LLC (AdMob, Google Play services)</td><td>United States and other countries where Google has data centers</td><td>googlekrsupport@google.com</td><td>Sections 2.2, 2.3 and 2.8</td><td>Showing ads, measuring performance, checking for app updates</td><td>Sent over the network when ads are requested and when the app starts</td><td>Per Google's policies</td></tr>
+          <tr><td>Unity Technologies (game engine)</td><td>United States and other countries where Unity has servers</td><td>dpo@unity3d.com</td><td>Section 2.4</td><td>Statistics to improve the engine's device support</td><td>Sent over the network when the app starts</td><td>Per Unity's policies</td></tr>
+          <tr><td>GitHub, Inc. (GitHub Pages)</td><td>United States and other countries where GitHub has servers</td><td>privacy@github.com</td><td>Section 2.7 (IP address, etc.)</td><td>Serving the notice file</td><td>Sent over the network when the app starts and when Notices is opened in Settings</td><td>Per GitHub's policies</td></tr>
         </tbody>
       </table>
       </div>
@@ -309,18 +308,24 @@
       <h2>5. Your rights and how to use them</h2>
 
       <ul>
-        <li>You may ask us at any time to access, correct or delete your personal information, or to stop processing it, and you may <strong>withdraw your consent</strong>.</li>
+        <li>You and your <strong>legal representative</strong> (such as a parent or guardian) may ask us at any time to access, correct or delete your personal information, or to stop processing it, and you may <strong>withdraw your consent</strong>. You can also make a request through someone you have authorised.</li>
         <li><strong>Withdraw data-collection consent:</strong> turn off <strong>Send Usage Data</strong> in Settings. From then on nothing new is sent.</li>
         <li><strong>Ad consent, advertising ID and personalised ads:</strong> use the options in sections 2.2 and 2.3.</li>
         <li>For information that Google, Unity or GitHub controls and we do not hold, you may need to use their own privacy tools; we will help you with that.</li>
-        <li>Send requests to the contact below. We will act without delay.</li>
+        <li>Send requests to the contact below. We will reply without delay. However, we hold nothing that identifies you (no name, contact details or account), so we cannot find, show, correct or delete your own records among the usage statistics and crash reports stored in Firebase (section 2.1). They are deleted automatically after the periods in section 3, and turning off "Send Usage Data" in Settings stops anything more being sent.</li>
       </ul>
 
       <h2>6. Deletion</h2>
 
       <p>
-        When the purpose is fulfilled or the retention period ends, personal information is deleted in a way that cannot be recovered.
+        When the purpose is fulfilled or the retention period ends, personal information is deleted without delay in a way that cannot be recovered, as follows.
       </p>
+      <ul>
+        <li><strong>Support emails:</strong> deleted from the mailbox and permanently from its trash once your request has been handled; anything the law requires us to keep is deleted the same way when that period ends.</li>
+        <li><strong>Usage statistics and crash reports:</strong> deleted automatically by Firebase after the periods in section 3. If you withdraw consent, what was already sent is deleted when those periods end; we cannot find a particular player's records to delete them sooner (section 5).</li>
+        <li><strong>Information on your device:</strong> we do not hold it; it is removed when you uninstall the app or clear the app's data in your device settings.</li>
+        <li><strong>Information processed by Google, Unity and GitHub:</strong> deleted under each company's policies.</li>
+      </ul>
 
       <h2>7. Security</h2>
 
@@ -331,7 +336,13 @@
       <h2>8. Children</h2>
 
       <p>
-        The Service is intended for people <strong>aged 13 and over</strong> and does not knowingly collect information from children under 13. If we learn we have collected such information, we will delete it without delay. A parent or guardian can request deletion at the contact below.
+        The Service is intended for people <strong>aged 13 and over</strong> and does not knowingly collect information from children under 13. If we learn that a child under 13 is using the Service, we will tell the parent or guardian how to stop using it and how to turn off usage statistics. Usage statistics and crash reports already sent cannot be traced to a particular child to be deleted; they are deleted automatically after the periods in section 3. A parent or guardian can contact us at the address below.
+      </p>
+      <p>
+        Under Korean law, processing the personal information of a child under 14 on the basis of consent requires the <strong>consent of the child's legal representative</strong>. The Service has no process for that consent, so <strong>players in Korea under 14 should choose "DECLINE" when the game asks about usage statistics and crash reports (section 2.1)</strong> on first launch. If you already agreed, turning off <strong>Send Usage Data</strong> in Settings stops anything new being sent, and the game works the same either way. Information already sent without a legal representative's consent cannot be traced to a particular child to be deleted; it is deleted automatically after the periods in section 3. A legal representative can contact us at the address below.
+      </p>
+      <p>
+        <strong>Personalised ads</strong>: we do not knowingly use the activity information of a child under 14 for personalised ads (Korea Communications Commission guidelines on online behavioural advertising). We do not collect your age, however, so the game cannot pick out children and turn personalised ads off for them. On a device used by a child under 14, the parent or guardian should delete the advertising ID under <strong>Settings &gt; Privacy &gt; Ads</strong> on the device so that personalised ads are not shown (sections 2.2 and 2.3); non-personalised ads still appear. If we learn that a child is using the Service, we will point the parent or guardian to the same steps.
       </p>
 
       <h2>9. External links</h2>
@@ -350,18 +361,59 @@
         <p><strong>Country:</strong> Republic of Korea</p>
       </div>
       <p>
-        If you are in the EEA or UK and believe your data protection rights have been violated, you can also lodge a complaint with your local data-protection authority.
+        If you are in the EEA or UK and believe your data protection rights have been violated, you can also lodge a complaint with your local data-protection authority (section 11).
       </p>
 
-      <h2>11. Changes</h2>
+      <h2>11. Additional information for players in the EEA, the UK and Switzerland</h2>
+
+      <p>
+        If you are in the European Economic Area (EEA), the United Kingdom or Switzerland, the following also applies under the General Data Protection Regulation (GDPR), the UK GDPR and the Swiss data protection law. FoxPip (section 10) is the controller responsible for the Service. Google, Unity and GitHub may also process some of this information as controllers under their own policies (section 4).
+      </p>
+
+      <h3>11.1 Legal bases</h3>
+      <div class="table-wrap">
+      <table>
+        <thead><tr><th>Processing</th><th>Legal basis</th></tr></thead>
+        <tbody>
+          <tr><td>Usage statistics and crash reports (2.1)</td><td>Your consent (GDPR Art. 6(1)(a)). You can withdraw it at any time in Settings.</td></tr>
+          <tr><td>Personalised ads (2.2, 2.3)</td><td>Your consent, collected through Google's consent form (Art. 6(1)(a)). You can change it at any time under "Privacy Options" in Settings.</td></tr>
+          <tr><td>Non-personalised (limited) ads, ad measurement and preventing invalid traffic (2.2)</td><td>Our legitimate interest in offering the game free of charge and keeping its ads free of fraud (Art. 6(1)(f))</td></tr>
+          <tr><td>Engine statistics (2.4)</td><td>Our legitimate interest in the game running correctly on your device (Art. 6(1)(f))</td></tr>
+          <tr><td>Notice file and update check (2.7, 2.8)</td><td>Necessary to provide the Service under the Terms of Service (Art. 6(1)(b))</td></tr>
+          <tr><td>Support emails (2.6)</td><td>Necessary to answer your request (Art. 6(1)(b)) and our legitimate interest in handling it (Art. 6(1)(f))</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>
+        You do not have to provide any information. If you decline usage statistics or personalised ads, the game works exactly the same. The Service does not make decisions about you based solely on automated processing that have legal or similarly significant effects.
+      </p>
+
+      <h3>11.2 Your rights</h3>
+      <ul>
+        <li>You have the right to access, rectify and erase your personal data, to restrict its processing, to data portability, and to <strong>object</strong> to processing based on our legitimate interests.</li>
+        <li>Where processing is based on consent, you can <strong>withdraw your consent</strong> at any time; this does not affect processing carried out before the withdrawal.</li>
+        <li>To use these rights, contact us as in sections 5 and 10. We do not hold your name, contact details or any account, and the identifiers in section 2.1 are not shown in the game, so we are not able to identify you in the usage statistics and crash reports. Under GDPR Art. 11, the rights to access, rectification, erasure, restriction and portability therefore do not apply to that data unless you give us information that lets us identify it; it is deleted automatically after the periods in section 3, and you can stop further collection at any time in Settings.</li>
+        <li>You have the right to <strong>lodge a complaint with a supervisory authority</strong>, in particular in the country where you live or work or where you believe the infringement took place.</li>
+      </ul>
+
+      <h3>11.3 International transfers</h3>
+      <p>
+        Information may be transferred to the United States and other countries outside the EEA, the UK and Switzerland (section 4). Google LLC and GitHub, Inc. are certified under the EU-U.S. Data Privacy Framework (with the UK Extension and the Swiss-U.S. Data Privacy Framework) and also rely on the European Commission's standard contractual clauses where required. Unity relies on the European Commission's standard contractual clauses and the UK International Data Transfer Addendum. Support emails reach us in the Republic of Korea, for which the European Commission and the UK have adopted adequacy decisions.
+      </p>
+
+      <h3>11.4 Age</h3>
+      <p>
+        The age at which you can consent to online services yourself depends on your country: 16 under the GDPR unless a country sets a lower age, which can be as low as 13 (13 in the UK). If you are below that age in your country, please choose <strong>DECLINE</strong> for usage statistics and do not agree to personalised ads in Google's consent form unless your parent or guardian agrees.
+      </p>
+
+      <h2>12. Changes</h2>
 
       <p>
         We may update this policy when the law, the Service or the way information is processed changes, and we will announce changes in the Service or on this page. If we add data or purposes in a material way, we will ask for your consent again where required.
       </p>
       <ul>
-        <li>Effective date: November 7, 2026</li>
-        <li>Last updated: November 7, 2026</li>
-        <li>This policy is the Service's first release version (Version 1.0.0). What was posted before the release has been merged into this version.</li>
+        <li>Effective date: December 9, 2026</li>
+        <li>Last updated: December 9, 2026</li>
       </ul>
 
       </section>
@@ -374,7 +426,7 @@
   </main>
   <script>
     // Version tabs by date: the newest version whose effective time has passed is shown first and labelled
-    // "current"; a later one is "upcoming", an earlier one "previous". #v1 (or #1.0.0) opens that version
+    // "current"; a later one is "upcoming", an earlier one "previous". #v1 (or #2026-12-09) opens that version
     // instead. Without JavaScript the version checked in the markup is shown.
     (function () {
       "use strict";

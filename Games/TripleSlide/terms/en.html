@@ -120,14 +120,10 @@
       cursor: pointer; padding: 10px 16px; border: 1px solid #d4d4d8; border-bottom: 0;
       border-radius: 8px 8px 0 0; background: #f3f4f6; color: #444; line-height: 1.4;
     }
-    .version-tabs label small { display: block; font-size: 13px; color: #666; }
     .version-panel { display: none; }
     #ver-1:checked ~ .version-tabs label[for="ver-1"] { background: #222; color: #fff; border-color: #222; }
-    #ver-1:checked ~ .version-tabs label[for="ver-1"] small { color: #ddd; }
     #ver-1:focus-visible ~ .version-tabs label[for="ver-1"] { outline: 2px solid #2563eb; outline-offset: 2px; }
     #ver-1:checked ~ #panel-1 { display: block; }
-    .change-box { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 20px 0; }
-    .change-box ul { margin: 8px 0; }
     .version-intro { color: #444; }
     @media (max-width: 520px) {
       .version-tabs { flex-wrap: nowrap; gap: 6px; }
@@ -142,26 +138,15 @@
 
     <h1>Terms of Service</h1>
 
-    <p class="version-intro"><strong>Version 1.0.0</strong> (the first release version, effective November 7, 2026) applies now. The document version matches the app version it first applies to; when the Terms are revised, a new version tab is added to this page.</p>
+    <p class="version-intro">These Terms are <strong>effective December 9, 2026</strong>. When they are revised, earlier versions remain available on this page.</p>
 
     <div class="versions">
-      <input type="radio" name="version" id="ver-1" data-version="1.0.0" data-effective="2026-11-07T00:00:00+09:00" checked />
-      <div class="version-tabs" role="group" aria-label="Document version">
-        <label for="ver-1"><span data-current="Version 1.0.0 (current)" data-upcoming="Version 1.0.0 (current)">Version 1.0.0 (current)</span><small>Effective November 7, 2026</small></label>
+      <input type="radio" name="version" id="ver-1" data-version="2026-12-09" data-effective="2026-12-09T00:00:00+09:00" checked />
+      <div class="version-tabs" role="group" aria-label="Effective dates">
+        <label for="ver-1"><span data-current="Effective December 9, 2026 (current)" data-upcoming="Effective December 9, 2026 (current)">Effective December 9, 2026 (current)</span></label>
       </div>
 
-      <section class="version-panel" id="panel-1" aria-label="Version 1.0.0">
-      <div class="change-box">
-        <p><strong>About this version</strong> (posted and effective November 7, 2026 · first release version)</p>
-        <ul>
-          <li>The Terms posted before the app's release (last updated November 4, 2026) have been combined with the additions below into the first release version. The app had not been released, so no player was ever under the earlier text.</li>
-          <li><strong>Article 9(2)</strong>: an internet connection is needed when the Service starts, to check that it is the latest version; without one, the Service cannot be used until it connects. Checking notices was also added to the features that need a connection.</li>
-          <li><strong>New Article 9(3)</strong>: if a newer version is available, the Service can be used after updating it.</li>
-          <li><strong>Article 24</strong>: the effective date is November 7, 2026.</li>
-        </ul>
-        <p>These Terms apply to you from the moment you agree to them on the consent screen shown when you first start the app. Contact: foxpip4855@gmail.com</p>
-      </div>
-
+      <section class="version-panel" id="panel-1" aria-label="Effective December 9, 2026">
 
       <div class="notice-box">
         Important provisions, including
@@ -198,7 +183,7 @@
       <h2>Article 4 (Agreement and age)</h2>
 
       <ol>
-        <li>The agreement is formed when you download the Service, agree to these Terms and begin to use it. The Service shows <strong>a screen on first launch where you review and agree to these Terms and the Privacy Policy</strong>, and you cannot start the Service without agreeing. You can read them again at any time in Settings. <strong>No account or sign-up is needed.</strong></li>
+        <li>The agreement is formed when you download the Service, agree to these Terms and begin to use it. The Service shows <strong>a screen on first launch where you agree to these Terms and confirm you have read the Privacy Policy</strong>, and you cannot start the Service without agreeing to these Terms. You can read them again at any time in Settings. <strong>No account or sign-up is needed.</strong></li>
         <li>The Service is intended for people <strong>aged 13 or over</strong>. Children under 13 may not use the Service.</li>
       </ol>
 
@@ -276,7 +261,7 @@
 
       <ol>
         <li>The Service shows ads provided by Google AdMob. An interstitial ad may appear when you leave the game-over screen.</li>
-        <li>Where <strong>rewarded ads</strong> are offered, the reward is paid only if you choose to watch and finish the ad. If you close one early, or an ad fails to load, no reward may be paid.</li>
+        <li>During a game, optional <strong>rewarded ads</strong> are offered that you choose to watch yourself ("Change a Ball" and "Undo"). You do not have to watch them, and the game continues the same if you do not. The reward is paid only if you choose to watch and finish the ad. If you close one early, or an ad fails to load, no reward may be paid.</li>
         <li>The content of ads is decided by advertisers and ad providers; the advertiser is responsible for the products and services it promotes.</li>
         <li>In some regions an ad-consent flow is shown; if you do not consent to personalised ads, non-personalised (limited) ads are shown.</li>
       </ol>
@@ -288,19 +273,17 @@
         <li>Users may not copy, distribute, transmit or create derivative works from the Service without the Company's prior consent.</li>
       </ol>
 
-      <h2>Article 15 (Restrictions on use and objections)</h2>
+      <h2>Article 15 (Restrictions on use)</h2>
 
-      <ol>
-        <li>If a user violates Article 8, the Company may, after notice, restrict that user's use of the Service. Where there is an urgent security issue, the Company may act first and explain afterwards.</li>
-        <li>A user who objects to a restriction may file an objection at the email address in Article 23. The Company replies with its review <strong>within 7 days</strong> of receipt.</li>
-      </ol>
+      <p>
+        The Company runs no accounts or servers, so it does not restrict individual users' use of the Service. If a user's breach of Article 8 causes harm to the Company or others, the Company may take action under the applicable law.
+      </p>
 
       <h2>Article 16 (Termination)</h2>
 
       <ol>
         <li><span class="key">A user may terminate the agreement at any time by deleting the app.</span></li>
         <li><span class="key">Deleting the app also deletes the <strong>Game Data stored on the device, and it cannot be recovered.</strong></span></li>
-        <li><span class="key">The Company may restrict use or terminate the agreement if a user commits a serious breach of these Terms.</span></li>
       </ol>
 
       <h2>Chapter 5. Liability</h2>
@@ -324,7 +307,7 @@
         <li><span class="key">The Company is not liable when it cannot provide the Service for reasons beyond its control, such as natural disasters, war, communication failures, or problems with devices, operating systems or app stores.</span></li>
         <li><span class="key">The Company is not liable for damage or loss of Game Data caused by the user (device problems, breach of these Terms and so on), except where caused by the Company's intent or gross negligence.</span></li>
         <li><span class="key">The Company is not liable for third-party content and links contained in ads.</span></li>
-        <li><span class="key">The Service is provided "as is", and the Company does not warrant that it is free of errors. The Company will, however, make reasonable efforts to fix errors it finds.</span></li>
+        <li><span class="key">The Service is provided "as is", and the Company does not warrant that it is free of errors. The Company will, however, make reasonable efforts to fix errors it finds, and this paragraph does not exclude liability for damage caused by the Company's intent or gross negligence.</span></li>
       </ol>
 
       <h2>Article 20 (Notices to users)</h2>
@@ -343,7 +326,7 @@
 
       <ol>
         <li>Users may send complaints and opinions about the Service to the email address in Article 23, and the Company will handle them promptly.</li>
-        <li>In a dispute between the Company and a user, mediation by relevant bodies such as the Korea Consumer Agency (1372) is available.</li>
+        <li>In a dispute between the Company and a user, mediation by relevant bodies such as the Korea Content Dispute Resolution Committee (www.kcdrc.kr, +82 1588-6234) and the Korea Consumer Agency (1372) is available.</li>
       </ol>
 
       <h2>Article 23 (Operator information and contact)</h2>
@@ -359,9 +342,8 @@
       <h2>Article 24 (Effective date)</h2>
 
       <ul>
-        <li>These Terms take effect on November 7, 2026, and apply to you from the moment you agree to them on the consent screen in the app.</li>
-        <li>Last updated: November 7, 2026</li>
-        <li>These Terms are the Service's first release version (Version 1.0.0). What was posted before the release has been merged into this version; it never applied to any player, so it is not kept separately.</li>
+        <li>These Terms take effect on December 9, 2026, and apply to you from the moment you agree to them on the consent screen in the app.</li>
+        <li>Last updated: December 9, 2026</li>
       </ul>
 
       </section>
@@ -374,7 +356,7 @@
   </main>
   <script>
     // Version tabs by date: the newest version whose effective time has passed is shown first and labelled
-    // "current"; a later one is "upcoming", an earlier one "previous". #v1 (or #1.0.0) opens that version
+    // "current"; a later one is "upcoming", an earlier one "previous". #v1 (or #2026-12-09) opens that version
     // instead. Without JavaScript the version checked in the markup is shown.
     (function () {
       "use strict";
